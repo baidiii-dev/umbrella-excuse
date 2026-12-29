@@ -1,0 +1,1 @@
+import os; ENTRY="I did not break in the rain; I folded after you used me to fish your keys from a storm drain, then asked a $7 umbrella to win a fistfight with the 8:03 crosswind outside the pharmacy."; os.makedirs("/output",exist_ok=True); open("/output/entry.txt","w").write(ENTRY); print(ENTRY)
